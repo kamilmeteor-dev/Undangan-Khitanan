@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Undangan Walimatul Khitan — Akmad Abdul Aziz</title>
+  <meta name="description" content="Undangan Walimatul Khitan Akmad Abdul Aziz, Putra dari Bpk. Supriyanto & Ibu Masturi. Jum'at, 18 Desember 2026 di Jalan Kamboja RT 023." />
+  <meta property="og:title" content="Undangan Walimatul Khitan — Akmad Abdul Aziz" />
+  <meta property="og:description" content="Jum'at, 18 Desember 2026 • Pukul 10.00 WITA s/d selesai • Jalan Kamboja RT 023" />
+  <meta property="og:image" content="1000268895.jpg" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Cormorant Garamond, Amiri & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --emerald-950: #06281e;
+      --emerald-900: #0b3b2d;
+      --emerald-800: #12523f;
+      --gold-400: #e3c485;
+      --gold-500: #c8a256;
+      --gold-600: #a67f36;
+      --ivory: #fbf8f1;
+      --ivory-dark: #f2ece0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--emerald-950);
+      color: #182b24;
+      overflow-x: hidden;
+    }
+
+    .font-display {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    .font-arabic {
+      font-family: 'Amiri', serif;
+    }
+
+    /* Pola geometris islami halus */
+    .islamic-pattern {
+      background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23d4af6a' stroke-width='0.75' stroke-opacity='0.14'%3E%3Cpath d='M40 0L49.5 30.5L80 40L49.5 49.5L40 80L30.5 49.5L0 40L30.5 30.5Z'/%3E%3Ccircle cx='40' cy='40' r='14'/%3E%3Cpath d='M0 0L20 20M80 0L60 20M0 80L20 60M80 80L60 60'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    .ivory-pattern {
+      background-color: var(--ivory);
+      background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23b59049' stroke-width='0.6' stroke-opacity='0.12'%3E%3Cpath d='M32 4L38 26L60 32L38 38L32 60L26 38L4 32L26 26Z'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    /* Bingkai emas berlapis */
+    .gold-border-card {
+      border: 1px solid rgba(200, 162, 86, 0.55);
+      box-shadow:
+        0 25px 65px -12px rgba(4, 24, 18, 0.45),
+        inset 0 0 0 1px rgba(200, 162, 86, 0.22);
+    }
+
+    /* Lengkungan kubah portrait foto */
+    .arch-frame {
+      border-radius: 9999px 9999px 28px 28px;
+      border: 3px solid #d4af6a;
+      box-shadow:
+        0 14px 32px rgba(11, 59, 45, 0.22),
+        0 0 0 6px rgba(212, 175, 106, 0.16);
+    }
+
+    .btn-gold-shimmer {
+      background: linear-gradient(135deg, #be9446 0%, #e5c889 50%, #b5893a 100%);
+      color: #07261c;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+
+    .btn-gold-shimmer:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 12px 24px rgba(190, 148, 70, 0.35);
+      filter: brightness(1.03);
+    }
+
+    .btn-gold-shimmer:active {
+      transform: translateY(0);
+    }
+
+    /* Transisi sampul pembuka */
+    #coverOverlay {
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.75s;
+    }
+
+    #coverOverlay.is-opened {
+      opacity: 0;
+      transform: scale(1.04);
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    /* Animasi muncul halus */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-fade-up {
+      animation: fadeUp 0.85s ease forwards;
+    }
+
+    @keyframes pulseRing {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(227, 196, 133, 0.45);
+      }
+      50% {
+        box-shadow: 0 0 0 8px rgba(227, 196, 133, 0);
+      }
+    }
+
+    .music-playing {
+      animation: pulseRing 2.2s infinite;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#d4af6a]/30 selection:text-[#0b3b2d]">
+
+  <!-- =========================================================
+       LAYAR SAMPUL PEMBUKA (COVER OVERLAY)
+  ========================================================== -->
+  <div
+    id="coverOverlay"
+    class="fixed inset-0 z-50 flex items-center justify-center bg-gradient-to-b from-[#052118] via-[#0b3b2d] to-[#06261c] islamic-pattern px-5 py-8 text-center"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="coverTitle"
+  >
+    <div class="w-full max-w-md rounded-[32px] border border-[#d4af6a]/45 bg-[#07291f]/85 backdrop-blur-md px-6 py-9 sm:px-9 sm:py-11 shadow-2xl relative overflow-hidden">
+      <!-- Ornamen sudut emas -->
+      <div class="pointer-events-none absolute top-3 left-3 w-8 h-8 border-t-2 border-l-2 border-[#d4af6a]/50 rounded-tl-xl"></div>
+      <div class="pointer-events-none absolute top-3 right-3 w-8 h-8 border-t-2 border-r-2 border-[#d4af6a]/50 rounded-tr-xl"></div>
+      <div class="pointer-events-none absolute bottom-3 left-3 w-8 h-8 border-b-2 border-l-2 border-[#d4af6a]/50 rounded-bl-xl"></div>
+      <div class="pointer-events-none absolute bottom-3 right-3 w-8 h-8 border-b-2 border-r-2 border-[#d4af6a]/50 rounded-br-xl"></div>
+
+      <p class="font-arabic text-2xl sm:text-3xl text-[#e5c889] mb-2" lang="ar" dir="rtl">
+        بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم
+      </p>
+      <span class="inline-block text-[11px] font-semibold tracking-[0.24em] uppercase text-[#d8c395] border border-[#d4af6a]/40 bg-[#d4af6a]/10 px-4 py-1.5 rounded-full mb-5">
+        Undangan Walimatul Khitan
+      </span>
+
+      <!-- Preview Foto Mini pada Sampul -->
+      <div class="mx-auto w-28 h-36 sm:w-32 sm:h-40 arch-frame overflow-hidden bg-[#104736] mb-5 relative">
+        <img
+          id="coverChildPhoto"
+          src="1000268895.jpg"
+          alt="Foto Akmad Abdul Aziz"
+          class="w-full h-full object-cover object-top"
+        />
+      </div>
+
+      <h1 id="coverTitle" class="font-display text-3xl sm:text-4xl font-bold text-[#fff9ec] tracking-wide leading-tight">
+        Akmad Abdul Aziz
+      </h1>
+      <p class="text-xs sm:text-sm text-[#d9ccb0] mt-2">
+        Putra dari <span class="font-semibold text-[#f3dfb3]">Bpk. Supriyanto &amp; Ibu Masturi</span>
+      </p>
+
+      <div class="my-6 flex items-center justify-center gap-3 text-[#d4af6a]/70">
+        <span class="h-px w-12 bg-[#d4af6a]/40"></span>
+        <span class="text-xs tracking-widest uppercase text-[#e5c889]">Jum'at, 18 Des 2026</span>
+        <span class="h-px w-12 bg-[#d4af6a]/40"></span>
+      </div>
+
+      <p class="text-xs text-[#c7d8d1] mb-6 leading-relaxed">
+        Tanpa mengurangi rasa hormat, kami mengundang Bapak/Ibu/Saudara/i untuk hadir memberikan doa restu.
+      </p>
+
+      <button
+        id="openInvitationBtn"
+        type="button"
+        class="btn-gold-shimmer w-full rounded-2xl py-3.5 px-6 font-bold text-sm sm:text-base tracking-wide flex items-center justify-center gap-2.5 cursor-pointer"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+        </svg>
+        <span>Buka Undangan</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       TOMBOL MUSIK LATAR MELAYANG (WEB AUDIO API)
+  ========================================================== -->
+  <button
+    id="musicToggleBtn"
+    type="button"
+    aria-label="Putar atau hentikan musik latar"
+    title="Musik Latar Instrumen"
+    class="fixed bottom-5 right-5 z-40 w-12 h-12 rounded-full bg-[#0b3b2d] text-[#e5c889] border border-[#d4af6a]/60 shadow-xl flex items-center justify-center hover:bg-[#12523f] transition cursor-pointer"
+  >
+    <!-- Ikon Sound On -->
+    <svg id="iconSoundOn" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M11 5L6 9H2v6h4l5 4V5zM15.54 8.46a5 5 0 010 7.07M19.07 4.93a10 10 0 010 14.14" />
+    </svg>
+    <!-- Ikon Sound Off -->
+    <svg id="iconSoundOff" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M11 5L6 9H2v6h4l5 4V5zM23 9l-6 6M17 9l6 6" />
+    </svg>
+  </button>
+
+  <!-- =========================================================
+       KONTEN UTAMA UNDANGAN ONLINE
+  ========================================================== -->
+  <div class="min-h-screen bg-gradient-to-b from-[#06281e] via-[#0b3b2d] to-[#06281e] islamic-pattern py-6 px-3 sm:py-12 sm:px-5">
+    <main class="max-w-xl mx-auto rounded-[32px] overflow-hidden ivory-pattern gold-border-card animate-fade-up">
+
+      <!-- 1. HEADER & SALAM PEMBUKA -->
+      <section class="bg-gradient-to-b from-[#093326] via-[#0e4736] to-[#135944] islamic-pattern text-[#fbf6ea] px-6 pt-10 pb-12 sm:px-10 text-center relative">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#d4af6a]/45 bg-[#d4af6a]/10 text-[#ecd399] text-[11px] font-semibold tracking-[0.22em] uppercase mb-5">
+          <span>Walimatul Khitan</span>
+        </div>
+
+        <p class="font-arabic text-2xl sm:text-3xl text-[#e7ca8c] mb-2" lang="ar" dir="rtl">
+          السَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ
+        </p>
+        <p class="text-xs sm:text-sm font-medium text-[#e9dcc0] tracking-wide mb-4">
+          Assalamu’alaikum Warahmatullahi Wabarakatuh
+        </p>
+
+        <p class="text-xs sm:text-sm text-[#d4e3dd] max-w-md mx-auto leading-relaxed">
+          Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan syukuran khitanan putra kami tercinta:
+        </p>
+
+        <!-- Ornamen Pemisah Emas -->
+        <div class="mt-6 flex items-center justify-center gap-3 text-[#d4af6a]" aria-hidden="true">
+          <span class="h-px w-14 bg-gradient-to-r from-transparent to-[#d4af6a]"></span>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z" />
+          </svg>
+          <span class="h-px w-14 bg-gradient-to-l from-transparent to-[#d4af6a]"></span>
+        </div>
+      </section>
+
+      <!-- 2. PROFIL ANAK & BINGKAI FOTO PORTRAIT -->
+      <section class="px-6 sm:px-10 -mt-8 text-center relative z-10">
+        <!-- Bingkai Portrait Kubah -->
+        <div class="relative mx-auto w-44 h-56 sm:w-52 sm:h-64 arch-frame overflow-hidden bg-[#124d3b] group">
+          <img
+            id="mainChildPhoto"
+            src="1000268895.jpg"
+            alt="Potret Akmad Abdul Aziz"
+            class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-[1.02]"
+          />
+
+          <!-- Tombol Ganti Foto Praktis di Sudut Bawah Bingkai -->
+          <label
+            for="photoFileInput"
+            title="Pilih atau ganti foto anak dari galeri"
+            class="absolute bottom-2.5 right-2.5 inline-flex items-center gap-1.5 rounded-full bg-[#093326]/90 hover:bg-[#093326] text-[#f3dfb3] border border-[#d4af6a]/60 px-3 py-1.5 text-[11px] font-medium shadow-lg cursor-pointer backdrop-blur-sm transition"
+          >
+            <svg class="w-3.5 h-3.5 text-[#e5c889]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+            <span>Ganti Foto</span>
+          </label>
+          <input id="photoFileInput" type="file" accept="image/*" class="hidden" />
+        </div>
+
+        <!-- Info Foto Fallback jika belum satu folder saat pratinjau -->
+        <p id="photoHelperText" class="hidden text-[11px] text-[#7a6332] bg-[#f6eedc] border border-[#d4af6a]/40 rounded-full px-3.5 py-1 mt-3 inline-block">
+          Menampilkan ilustrasi bawaan. Pastikan file <code class="font-semibold">1000268895.jpg</code> satu folder dengan <code class="font-semibold">index.html</code> atau klik "Ganti Foto".
+        </p>
+
+        <!-- Nama Anak & Orang Tua -->
+        <div class="mt-6">
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-[#0b3b2d] tracking-tight">
+            Akmad Abdul Aziz
+          </h2>
+          <p class="text-xs sm:text-sm uppercase tracking-[0.16em] text-[#9b7735] font-semibold mt-2">
+            Putra dari
+          </p>
+          <p class="text-base sm:text-lg font-semibold text-[#1b362d] mt-1">
+            Bpk. Supriyanto &amp; Ibu Masturi
+          </p>
+        </div>
+
+        <!-- Kutipan Doa Khitan -->
+        <blockquote class="mt-6 rounded-2xl bg-[#f5efe2]/90 border border-[#d9c496] px-5 py-4 text-xs sm:text-sm text-[#394f46] italic leading-relaxed">
+          “Ya Allah, jadikanlah ia anak yang saleh, sehat jasmani dan rohani, cerdas akalnya, lembut hatinya, serta berbakti kepada kedua orang tua, agama, dan bangsa.”
+        </blockquote>
+      </section>
+
+      <!-- 3. HITUNG MUNDUR (COUNTDOWN) -->
+      <section class="px-6 sm:px-10 mt-8" aria-label="Hitung mundur waktu acara">
+        <div class="text-center mb-3.5">
+          <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-[#9b7735]">
+            Menghitung Hari Bahagia
+          </span>
+        </div>
+
+        <div class="grid grid-cols-4 gap-2.5 sm:gap-3.5 text-center">
+          <div class="rounded-2xl bg-gradient-to-b from-[#0d4232] to-[#082e23] text-[#fbf6ea] border border-[#d4af6a]/45 py-3.5 px-2 shadow-md">
+            <span id="cdDays" class="block font-display text-2xl sm:text-3xl font-bold text-[#edd196]">00</span>
+            <span class="text-[11px] text-[#cfe0d9] tracking-wide">Hari</span>
+          </div>
+          <div class="rounded-2xl bg-gradient-to-b from-[#0d4232] to-[#082e23] text-[#fbf6ea] border border-[#d4af6a]/45 py-3.5 px-2 shadow-md">
+            <span id="cdHours" class="block font-display text-2xl sm:text-3xl font-bold text-[#edd196]">00</span>
+            <span class="text-[11px] text-[#cfe0d9] tracking-wide">Jam</span>
+          </div>
+          <div class="rounded-2xl bg-gradient-to-b from-[#0d4232] to-[#082e23] text-[#fbf6ea] border border-[#d4af6a]/45 py-3.5 px-2 shadow-md">
+            <span id="cdMinutes" class="block font-display text-2xl sm:text-3xl font-bold text-[#edd196]">00</span>
+            <span class="text-[11px] text-[#cfe0d9] tracking-wide">Menit</span>
+          </div>
+          <div class="rounded-2xl bg-gradient-to-b from-[#0d4232] to-[#082e23] text-[#fbf6ea] border border-[#d4af6a]/45 py-3.5 px-2 shadow-md">
+            <span id="cdSeconds" class="block font-display text-2xl sm:text-3xl font-bold text-[#edd196]">00</span>
+            <span class="text-[11px] text-[#cfe0d9] tracking-wide">Detik</span>
+          </div>
+        </div>
+        <p id="countdownStatus" class="text-center text-xs text-[#546b62] mt-2.5">
+          Menuju Jum'at, 18 Desember 2026 • Pukul 10.00 WITA
+        </p>
+      </section>
+
+      <!-- 4. WAKTU & LOKASI ACARA -->
+      <section class="px-6 sm:px-10 mt-8">
+        <div class="rounded-3xl bg-white/85 border border-[#d9c496] p-6 sm:p-7 shadow-sm space-y-5 relative overflow-hidden">
+          <div class="text-center border-b border-[#ebe1cc] pb-4">
+            <h3 class="font-display text-2xl sm:text-3xl font-bold text-[#0b3b2d]">
+              Waktu &amp; Tempat Acara
+            </h3>
+            <p class="text-xs text-[#647870] mt-1">
+              Kehadiran serta doa restu Bapak/Ibu/Saudara/i merupakan kehormatan bagi kami
+            </p>
+          </div>
+
+          <div class="space-y-4">
+            <!-- Hari & Tanggal -->
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-[#eef5f1] border border-[#0b3b2d]/15 text-[#0b3b2d] flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-[#9b7735]">Hari &amp; Tanggal</p>
+                <p class="text-sm sm:text-base font-bold text-[#142b23] mt-0.5">Jum'at, 18 Desember 2026</p>
+              </div>
+            </div>
+
+            <!-- Waktu -->
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-[#eef5f1] border border-[#0b3b2d]/15 text-[#0b3b2d] flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-[#9b7735]">Waktu</p>
+                <p class="text-sm sm:text-base font-bold text-[#142b23] mt-0.5">Pukul 10.00 WITA s/d selesai</p>
+              </div>
+            </div>
+
+            <!-- Alamat -->
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-[#eef5f1] border border-[#0b3b2d]/15 text-[#0b3b2d] flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-[#9b7735]">Alamat Lokasi</p>
+                <p class="text-sm sm:text-base font-bold text-[#142b23] mt-0.5">Jalan Kamboja RT 023</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tombol Aksi Undangan Murni -->
+          <div class="pt-3 border-t border-[#ebe1cc] space-y-2.5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <!-- Salin Alamat -->
+              <button
+                id="copyAddressBtn"
+                type="button"
+                class="w-full rounded-xl bg-[#eef5f1] hover:bg-[#e1efe7] text-[#0b3b2d] border border-[#0b3b2d]/20 font-semibold text-xs sm:text-sm py-3 px-4 flex items-center justify-center gap-2 transition cursor-pointer"
+              >
+                <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                <span>Salin Alamat</span>
+              </button>
+
+              <!-- Buka Google Maps -->
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Jalan%20Kamboja%20RT%20023"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full rounded-xl bg-[#0b3b2d] hover:bg-[#12523f] text-[#fbf6ea] font-semibold text-xs sm:text-sm py-3 px-4 flex items-center justify-center gap-2 transition"
+              >
+                <svg class="w-4 h-4 shrink-0 text-[#e5c889]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
+                </svg>
+                <span>Buka Google Maps</span>
+              </a>
+            </div>
+
+            <!-- Simpan ke Kalender (.ics + Google Calendar) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <button
+                id="downloadIcsBtn"
+                type="button"
+                class="w-full rounded-xl bg-[#f7f1e3] hover:bg-[#efe4cc] text-[#6b4e19] border border-[#d4af6a]/55 font-semibold text-xs sm:text-sm py-3 px-4 flex items-center justify-center gap-2 transition cursor-pointer"
+              >
+                <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 18h16" />
+                </svg>
+                <span>Simpan Kalender (.ics)</span>
+              </button>
+
+              <a
+                id="googleCalLink"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full rounded-xl bg-[#f7f1e3] hover:bg-[#efe4cc] text-[#6b4e19] border border-[#d4af6a]/55 font-semibold text-xs sm:text-sm py-3 px-4 flex items-center justify-center gap-2 transition"
+              >
+                <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                </svg>
+                <span>Google Calendar</span>
+              </a>
+            </div>
+
+            <!-- Bagikan Undangan (Web Share / WhatsApp) -->
+            <button
+              id="shareInvitationBtn"
+              type="button"
+              class="btn-gold-shimmer w-full rounded-xl font-bold text-xs sm:text-sm py-3.5 px-5 flex items-center justify-center gap-2 cursor-pointer"
+            >
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
+              </svg>
+              <span>Bagikan Undangan ke WhatsApp / Sosmed</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. PENUTUP & HORMAT KAMI -->
+      <footer class="mt-9 bg-gradient-to-b from-[#0b3b2d] to-[#06241b] islamic-pattern text-[#fbf6ea] px-6 py-9 sm:px-10 text-center border-t border-[#d4af6a]/40">
+        <p class="text-xs sm:text-sm text-[#d9e5e0] max-w-md mx-auto leading-relaxed">
+          Merupakan suatu kebahagiaan dan kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu kepada putra kami.
+        </p>
+
+        <p class="font-arabic text-xl sm:text-2xl text-[#e5c889] mt-5" lang="ar" dir="rtl">
+          وَالسَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ
+        </p>
+        <p class="text-xs sm:text-sm font-medium text-[#e9dcc0] mt-1">
+          Wassalamu’alaikum Warahmatullahi Wabarakatuh
+        </p>
+
+        <div class="mt-6 pt-5 border-t border-[#d4af6a]/25">
+          <p class="text-[11px] uppercase tracking-[0.2em] text-[#d4af6a]">Kami yang berbahagia,</p>
+          <p class="font-display text-xl sm:text-2xl font-bold text-[#fff8e7] mt-1">
+            Kel. Bpk. Supriyanto &amp; Ibu Masturi
+          </p>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <!-- =========================================================
+       TOAST NOTIFICATION HALUS (TANPA ALERT)
+  ========================================================== -->
+  <div
+    id="toastBanner"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 hidden max-w-[92vw] sm:max-w-md rounded-2xl bg-[#07291f] text-[#fbf6ea] border border-[#d4af6a]/60 px-4 py-3 text-xs sm:text-sm font-medium shadow-2xl text-center"
+  ></div>
+
+  <script>
+    // =========================================================
+    // 1. KONFIGURASI DATA ACARA
+    // =========================================================
+    const EVENT_INFO = {
+      title: 'Walimatul Khitan — Akmad Abdul Aziz',
+      childName: 'Akmad Abdul Aziz',
+      parents: 'Bpk. Supriyanto & Ibu Masturi',
+      dateText: "Jum'at, 18 Desember 2026",
+      timeText: 'Pukul 10.00 WITA s/d selesai',
+      address: 'Jalan Kamboja RT 023',
+      // Target waktu acara: 18 Desember 2026 pukul 10:00 WITA (+08:00)
+      targetIso: '2026-12-18T10:00:00+08:00',
+    };
+
+    // =========================================================
+    // 2. TOAST NOTIFICATION HELPER
+    // =========================================================
+    let toastTimeout = null;
+    function showToast(message) {
+      const toast = document.getElementById('toastBanner');
+      toast.textContent = message;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 3200);
+    }
+
+    // =========================================================
+    // 3. FALLBACK SVG & GANTI FOTO ANAK DI LAYAR
+    // =========================================================
+    const FALLBACK_PORTRAIT_SVG =
+      'data:image/svg+xml;charset=UTF-8,' +
+      encodeURIComponent(`
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 400" fill="none">
+          <defs>
+            <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#135944"/>
+              <stop offset="100%" stop-color="#082c21"/>
+            </linearGradient>
+            <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#e6c888"/>
+              <stop offset="100%" stop-color="#b5893a"/>
+            </linearGradient>
+          </defs>
+          <rect width="320" height="400" fill="url(#bg)"/>
+          <circle cx="160" cy="148" r="76" stroke="url(#gold)" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.55"/>
+          <!-- Peci -->
+          <path d="M118 112 C118 86, 202 86, 202 112 L205 130 L115 130 Z" fill="#071913" stroke="url(#gold)" stroke-width="1.5"/>
+          <!-- Wajah -->
+          <circle cx="160" cy="154" r="38" fill="#e9cfb0"/>
+          <!-- Baju Koko -->
+          <path d="M84 335 C84 264, 118 222, 160 222 C202 222, 236 264, 236 335 Z" fill="#1b6b53" stroke="url(#gold)" stroke-width="1.5"/>
+          <path d="M160 222 L160 315" stroke="url(#gold)" stroke-width="2.5"/>
+          <text x="160" y="372" text-anchor="middle" fill="#e6c888" font-family="Georgia, serif" font-size="14" font-weight="bold">Akmad Abdul Aziz</text>
+        </svg>
+      `);
+
+    const coverImg = document.getElementById('coverChildPhoto');
+    const mainImg = document.getElementById('mainChildPhoto');
+    const photoHelperText = document.getElementById('photoHelperText');
+
+    function applyFallbackPhoto() {
+      if (coverImg.src !== FALLBACK_PORTRAIT_SVG) {
+        coverImg.src = FALLBACK_PORTRAIT_SVG;
+      }
+      if (mainImg.src !== FALLBACK_PORTRAIT_SVG) {
+        mainImg.src = FALLBACK_PORTRAIT_SVG;
+      }
+      photoHelperText.classList.remove('hidden');
+    }
+
+    coverImg.addEventListener('error', applyFallbackPhoto);
+    mainImg.addEventListener('error', applyFallbackPhoto);
+
+    // Mengizinkan pengguna memilih foto langsung dari galeri perangkat tanpa coding
+    document.getElementById('photoFileInput').addEventListener('change', (event) => {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        const resultUrl = e.target.result;
+        coverImg.src = resultUrl;
+        mainImg.src = resultUrl;
+        photoHelperText.classList.add('hidden');
+        showToast('Foto berhasil dipasang pada undangan.');
+      };
+      reader.readAsDataURL(file);
+    });
+
+    // =========================================================
+    // 4. HITUNG MUNDUR (COUNTDOWN) MENUJU 18 DESEMBER 2026 10:00 WITA
+    // =========================================================
+    const targetTimestamp = new Date(EVENT_INFO.targetIso).getTime();
+
+    function updateCountdown() {
+      const now = Date.now();
+      const diff = targetTimestamp - now;
+      const statusEl = document.getElementById('countdownStatus');
+
+      if (diff <= 0) {
+        document.getElementById('cdDays').textContent = '00';
+        document.getElementById('cdHours').textContent = '00';
+        document.getElementById('cdMinutes').textContent = '00';
+        document.getElementById('cdSeconds').textContent = '00';
+        statusEl.textContent = 'Alhamdulillah, acara sedang berlangsung atau telah terlaksana.';
+        return;
+      }
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const minutes = Math.floor((diff / (1000 * 60)) % 60);
+      const seconds = Math.floor((diff / 1000) % 60);
+
+      document.getElementById('cdDays').textContent = String(days).padStart(2, '0');
+      document.getElementById('cdHours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('cdMinutes').textContent = String(minutes).padStart(2, '0');
+      document.getElementById('cdSeconds').textContent = String(seconds).padStart(2, '0');
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // =========================================================
+    // 5. SALIN ALAMAT LOKASI
+    // =========================================================
+    document.getElementById('copyAddressBtn').addEventListener('click', () => {
+      const text = EVENT_INFO.address;
+      const tempArea = document.createElement('textarea');
+      tempArea.value = text;
+      tempArea.setAttribute('readonly', '');
+      tempArea.style.position = 'fixed';
+      tempArea.style.left = '-9999px';
+      document.body.appendChild(tempArea);
+      tempArea.select();
+
+      let success = false;
+      try {
+        success = document.execCommand('copy');
+      } catch (err) {
+        success = false;
+      }
+      document.body.removeChild(tempArea);
+
+      if (success) {
+        showToast('Alamat "Jalan Kamboja RT 023" berhasil disalin.');
+      } else if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard
+          .writeText(text)
+          .then(() => showToast('Alamat "Jalan Kamboja RT 023" berhasil disalin.'))
+          .catch(() => showToast(`Alamat: ${text}`));
+      } else {
+        showToast(`Alamat: ${text}`);
+      }
+    });
+
+    // =========================================================
+    // 6. SIMPAN KE KALENDER (.ICS & GOOGLE CALENDAR)
+    // =========================================================
+    // 18 Desember 2026 pukul 10:00 WITA (UTC+8) = 02:00 UTC sampai 06:00 UTC (14:00 WITA)
+    const googleCalParams = new URLSearchParams({
+      action: 'TEMPLATE',
+      text: EVENT_INFO.title,
+      dates: '20261218T020000Z/20261218T060000Z',
+      details: `Syukuran Walimatul Khitan ${EVENT_INFO.childName}, Putra dari ${EVENT_INFO.parents}. Pukul 10.00 WITA s/d selesai.`,
+      location: EVENT_INFO.address,
+    });
+    document.getElementById('googleCalLink').href = `https://calendar.google.com/calendar/render?${googleCalParams.toString()}`;
+
+    document.getElementById('downloadIcsBtn').addEventListener('click', () => {
+      const icsLines = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//Undangan Walimatul Khitan//ID',
+        'CALSCALE:GREGORIAN',
+        'BEGIN:VEVENT',
+        'UID:khitan-akmad-abdul-aziz-20261218@undangan',
+        'DTSTAMP:20261212T080000Z',
+        'DTSTART:20261218T020000Z',
+        'DTEND:20261218T060000Z',
+        `SUMMARY:${EVENT_INFO.title}`,
+        `DESCRIPTION:Syukuran Walimatul Khitan ${EVENT_INFO.childName} (Putra dari ${EVENT_INFO.parents}). Pukul 10.00 WITA s/d selesai.`,
+        `LOCATION:${EVENT_INFO.address}`,
+        'END:VEVENT',
+        'END:VCALENDAR',
+      ].join('\r\n');
+
+      const blob = new Blob([icsLines], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'Walimatul-Khitan-Akmad-Abdul-Aziz.ics';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+      showToast('File kalender (.ics) berhasil diunduh.');
+    });
+
+    // =========================================================
+    // 7. BAGIKAN UNDANGAN (WEB SHARE API / WHATSAPP)
+    // =========================================================
+    document.getElementById('shareInvitationBtn').addEventListener('click', async () => {
+      const pageUrl = window.location.href;
+      const mapsUrl = 'https://www.google.com/maps/search/?api=1&query=Jalan%20Kamboja%20RT%20023';
+      const shareMessage = [
+        'Assalamu’alaikum Warahmatullahi Wabarakatuh ✨',
+        'Dengan memohon rahmat dan ridho Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk hadir pada acara *Walimatul Khitan* putra kami:',
+        '',
+        `*${EVENT_INFO.childName}*`,
+        `Putra dari ${EVENT_INFO.parents}`,
+        '',
+        `📅 Hari/Tanggal: ${EVENT_INFO.dateText}`,
+        `⏰ Waktu: ${EVENT_INFO.timeText}`,
+        `📍 Alamat: ${EVENT_INFO.address}`,
+        `🗺️ Google Maps: ${mapsUrl}`,
+        pageUrl.startsWith('http') ? `🔗 Link Undangan: ${pageUrl}` : '',
+        '',
+        'Merupakan suatu kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir memberikan doa restu. Wassalamu’alaikum Wr. Wb. 🙏',
+      ]
+        .filter(Boolean)
+        .join('\n');
+
+      if (navigator.share) {
+        try {
+          await navigator.share({
+            title: EVENT_INFO.title,
+            text: shareMessage,
+            url: pageUrl.startsWith('http') ? pageUrl : undefined,
+          });
+          return;
+        } catch (err) {
+          // Lanjut ke WhatsApp jika pengguna membatalkan dialog share sistem
+        }
+      }
+
+      const waUrl = `https://wa.me/?text=${encodeURIComponent(shareMessage)}`;
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+    });
+
+    // =========================================================
+    // 8. MUSIK LATAR INSTRUMEN LEMBUT (WEB AUDIO API - TANPA MP3 EKSTERNAL)
+    // =========================================================
+    let audioCtx = null;
+    let isMusicPlaying = false;
+    let melodyTimer = null;
+
+    // Tangga nada Hijaz / bernuansa Timur Tengah lembut (frekuensi Hz)
+    const MELODY_NOTES = [
+      293.66, // D4
+      311.13, // Eb4
+      369.99, // F#4
+      392.00, // G4
+      440.00, // A4
+      466.16, // Bb4
+      440.00, // A4
+      392.00, // G4
+      369.99, // F#4
+      311.13, // Eb4
+      293.66, // D4
+      220.00, // A3
+    ];
+    let noteIndex = 0;
+
+    function playSoftPluck(freq) {
+      if (!audioCtx || !isMusicPlaying) return;
+      const now = audioCtx.currentTime;
+
+      const osc = audioCtx.createOscillator();
+      const subOsc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      const filter = audioCtx.createBiquadFilter();
+
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(freq, now);
+
+      subOsc.type = 'triangle';
+      subOsc.frequency.setValueAtTime(freq * 0.5, now);
+
+      filter.type = 'lowpass';
+      filter.frequency.setValueAtTime(920, now);
+
+      gain.gain.setValueAtTime(0.0001, now);
+      gain.gain.exponentialRampToValueAtTime(0.045, now + 0.18);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + 1.65);
+
+      osc.connect(filter);
+      subOsc.connect(filter);
+      filter.connect(gain);
+      gain.connect(audioCtx.destination);
+
+      osc.start(now);
+      subOsc.start(now);
+      osc.stop(now + 1.75);
+      subOsc.stop(now + 1.75);
+    }
+
+    function updateMusicButtonUI() {
+      const btn = document.getElementById('musicToggleBtn');
+      const iconOn = document.getElementById('iconSoundOn');
+      const iconOff = document.getElementById('iconSoundOff');
+
+      if (isMusicPlaying) {
+        btn.classList.add('music-playing');
+        iconOn.classList.remove('hidden');
+        iconOff.classList.add('hidden');
+      } else {
+        btn.classList.remove('music-playing');
+        iconOn.classList.add('hidden');
+        iconOff.classList.remove('hidden');
+      }
+    }
+
+    function startBackgroundMusic() {
+      try {
+        if (!audioCtx) {
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          audioCtx = new AudioContextClass();
+        }
+        if (audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
+        if (isMusicPlaying) return;
+
+        isMusicPlaying = true;
+        updateMusicButtonUI();
+
+        playSoftPluck(MELODY_NOTES[noteIndex]);
+        noteIndex = (noteIndex + 1) % MELODY_NOTES.length;
+
+        melodyTimer = setInterval(() => {
+          playSoftPluck(MELODY_NOTES[noteIndex]);
+          noteIndex = (noteIndex + 1) % MELODY_NOTES.length;
+        }, 1250);
+      } catch (err) {
+        isMusicPlaying = false;
+        updateMusicButtonUI();
+      }
+    }
+
+    function stopBackgroundMusic() {
+      isMusicPlaying = false;
+      clearInterval(melodyTimer);
+      melodyTimer = null;
+      updateMusicButtonUI();
+    }
+
+    document.getElementById('musicToggleBtn').addEventListener('click', () => {
+      if (isMusicPlaying) {
+        stopBackgroundMusic();
+        showToast('Musik latar dijeda.');
+      } else {
+        startBackgroundMusic();
+        showToast('Musik latar dinyalakan.');
+      }
+    });
+
+    // =========================================================
+    // 9. SAMPUL PEMBUKA (BUKA UNDANGAN)
+    // =========================================================
+    document.getElementById('openInvitationBtn').addEventListener('click', () => {
+      const cover = document.getElementById('coverOverlay');
+      cover.classList.add('is-opened');
+      startBackgroundMusic();
+    });
+  </script>
+</body>
+</html>
